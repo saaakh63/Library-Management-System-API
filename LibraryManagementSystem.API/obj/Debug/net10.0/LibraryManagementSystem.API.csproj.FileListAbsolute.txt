@@ -1,0 +1,8 @@
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.API\obj\Debug\net10.0\LibraryManagementSystem.API.csproj.AssemblyReference.cache
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.API\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.API\obj\Debug\net10.0\LibraryManagementSystem.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.API\obj\Debug\net10.0\LibraryManagementSystem.API.AssemblyInfoInputs.cache
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.API\obj\Debug\net10.0\LibraryManagementSystem.API.AssemblyInfo.cs
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.API\obj\Debug\net10.0\LibraryManagementSystem.API.csproj.CoreCompileInputs.cache
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.API\obj\Debug\net10.0\LibraryManagementSystem.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.API\obj\Debug\net10.0\LibraryManagementSystem.API.MvcApplicationPartsAssemblyInfo.cache

@@ -1,0 +1,15 @@
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.Business\bin\Debug\net10.0\LibraryManagementSystem.Business.deps.json
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.Business\bin\Debug\net10.0\LibraryManagementSystem.Business.dll
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.Business\bin\Debug\net10.0\LibraryManagementSystem.Business.pdb
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.Business\bin\Debug\net10.0\LibraryManagementSystem.Data.dll
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.Business\bin\Debug\net10.0\LibraryManagementSystem.Data.pdb
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.Business\obj\Debug\net10.0\LibraryManagementSystem.Business.csproj.AssemblyReference.cache
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.Business\obj\Debug\net10.0\LibraryManagementSystem.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.Business\obj\Debug\net10.0\LibraryManagementSystem.Business.AssemblyInfoInputs.cache
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.Business\obj\Debug\net10.0\LibraryManagementSystem.Business.AssemblyInfo.cs
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.Business\obj\Debug\net10.0\LibraryManagementSystem.Business.csproj.CoreCompileInputs.cache
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.Business\obj\Debug\net10.0\LibraryM.C4B13E53.Up2Date
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.Business\obj\Debug\net10.0\LibraryManagementSystem.Business.dll
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.Business\obj\Debug\net10.0\refint\LibraryManagementSystem.Business.dll
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.Business\obj\Debug\net10.0\LibraryManagementSystem.Business.pdb
+C:\Users\Sara Khalifa\OneDrive\Desktop\code81\LibraryManagementSystem.Business\obj\Debug\net10.0\ref\LibraryManagementSystem.Business.dll
